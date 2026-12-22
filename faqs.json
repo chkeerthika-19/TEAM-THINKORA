@@ -1,0 +1,19 @@
+
+[
+  {
+    "category": "Courses",
+    "questions": [
+      "What courses are offered?",
+      "Which engineering branches are available?"
+    ],
+    "answer": "Raghu Engineering College offers various engineering programmes. Please refer to the official college information for the current list."
+  },
+  {
+    "category": "Facilities",
+    "questions": [
+      "Is hostel available?",
+      "Does the college have hostel facilities?"
+    ],
+    "answer": "Please contact the college administration for current hostel availability and accommodation details."
+  }
+]
